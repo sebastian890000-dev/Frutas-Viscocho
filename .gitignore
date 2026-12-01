@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# videos y archivos de Blender (no son parte de la app)
+/video-seo/
